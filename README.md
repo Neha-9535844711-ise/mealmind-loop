@@ -4,9 +4,9 @@
 
 ## Submission links (replace before submitting)
 
-- Demo video: **[PLACEHOLDER - replace with demo video URL]**
+- Demo video: https://drive.google.com/file/d/1iExAVscqyPN9EAHfc7JJL9sOOinWNgrQ/view?usp=sharing
 - Live deployed application: https://neha-9535844711-ise.github.io/mealmind-loop/
-- LinkedIn post (mention COPG Global and Zero Day Arena): **[PLACEHOLDER - replace with LinkedIn post URL]**
+- LinkedIn post (mention COPG Global and Zero Day Arena):  https://lnkd.in/p/dM22N6Tv
 
 
 
@@ -14,7 +14,7 @@
 
 MEALMIND LOOP is a browser-based food management platform for restaurants, college hostels, hotels and event
 caterers. It forecasts how much food to prepare, tracks what was actually served and wasted, calculates the
-financial loss, and lists safe surplus food so that organisations can claim it.
+financial loss, and lists safe surplus food so that organisations can claim it.https://drive.google.com/file/d/1iExAVscqyPN9EAHfc7JJL9sOOinWNgrQ/view?usp=sharing
 
 ## Problem Statement
 
