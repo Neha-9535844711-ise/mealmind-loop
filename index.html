@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="MEALMIND LOOP predicts food demand, tracks waste and redistributes safe surplus food." />
+    <title>MEALMIND LOOP - Predict Better. Cook Smarter. Waste Less.</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="/assets/images/logo.svg" alt="" width="40" height="40" />
+          <div><strong>MEALMIND LOOP</strong><small>Predict. Cook. Redistribute.</small></div>
+        </div>
+        <div id="nav"></div>
+        <p class="sidebar-note">Data lives in this browser only (localStorage) and is not shared between users.</p>
+      </aside>
+      <main id="main" class="content" tabindex="-1">
+        <section id="view-dashboard" class="view">
+          <header class="view-head"><h1>Kitchen dashboard</h1><p>Live totals from every record you enter.</p></header>
+          <div id="body-dashboard"></div>
+        </section>
+        <section id="view-prediction" class="view" hidden>
+          <header class="view-head"><h1>Demand prediction</h1>
+            <p>A rule-based predictive analytics engine: weighted averages, weekday and event multipliers, and a
+              correction learned from your feedback. It is not a trained AI or machine-learning model.</p></header>
+          <div id="body-prediction"></div>
+        </section>
+        <section id="view-waste" class="view" hidden>
+          <header class="view-head"><h1>Food waste tracker</h1>
+            <p>Waste = prepared - served. Waste % and financial loss are calculated for you.</p></header>
+          <div id="body-waste"></div>
+        </section>
+        <section id="view-donations" class="view" hidden>
+          <header class="view-head"><h1>Food redistribution</h1>
+            <p>Leftovers are never assumed safe. Confirm safe handling and set a collection deadline before listing.</p></header>
+          <div id="body-donations"></div>
+        </section>
+        <section id="view-history" class="view" hidden>
+          <header class="view-head"><h1>Feedback and history</h1>
+            <p>Enter what actually happened. The gap between forecast and reality improves the next prediction.</p></header>
+          <div id="body-history"></div>
+        </section>
+        <section id="view-analytics" class="view" hidden>
+          <header class="view-head"><h1>Analytics</h1><p>Demand, waste, donations and accuracy from your own data.</p></header>
+          <div id="body-analytics"></div>
+        </section>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

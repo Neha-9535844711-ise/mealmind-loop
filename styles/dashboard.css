@@ -1,0 +1,71 @@
+/* Dashboard, charts, stat tiles, forecast results and donation board. */
+.hero {
+  padding: 28px; border-radius: var(--radius); color: #fff; margin-bottom: 20px;
+  background: linear-gradient(120deg, var(--primary-dark), var(--primary) 70%, #16a34a 140%);
+}
+.hero h2 { font-size: clamp(1.4rem, 3vw, 2rem); }
+.hero p { margin-top: 8px; max-width: 62ch; color: #efe6ff; }
+
+.stat-grid, .result-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 20px;
+}
+/* Stat tiles: the coloured top border encodes meaning (purple neutral, green good, amber/red loss). */
+.stat-card {
+  display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; background: var(--card);
+  border: 1px solid var(--border); border-radius: 14px; border-top: 4px solid var(--primary);
+}
+.stat-label { font-size: 0.85rem; color: var(--muted); }
+.stat-value { font-size: 1.7rem; font-variant-numeric: tabular-nums; text-transform: capitalize; }
+.stat-note { color: var(--muted); }
+.stat-green { border-top-color: var(--green); }
+.stat-green .stat-value { color: var(--green); }
+.stat-amber { border-top-color: #f59e0b; }
+.stat-amber .stat-value { color: var(--amber); }
+.stat-red { border-top-color: var(--red); }
+.stat-red .stat-value { color: var(--red); }
+
+/* Chart grid: cards flow to one column on narrow screens. */
+.chart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-bottom: 20px; }
+.chart-grid.two-up { grid-template-columns: repeat(2, 1fr); }
+.chart-card h3 { font-size: 1rem; margin-bottom: 12px; }
+.chart-box { position: relative; height: 260px; }
+.is-wide { grid-column: 1 / -1; }
+
+/* Activity feed: one row per recent event with a colour-coded dot. */
+.activity-list { list-style: none; margin: 12px 0 0; padding: 0; }
+.activity-list li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.activity-list li:last-child { border-bottom: 0; }
+.activity-text { flex: 1; }
+.activity-list time { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--primary); flex: none; }
+.dot-donation { background: var(--green); }
+.dot-feedback { background: #f59e0b; }
+
+/* Prediction screen */
+.two-col { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.result-slot h3 { margin-bottom: 14px; }
+.result-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-bottom: 0; }
+
+/* Donation board */
+/* Donation board: green top border signals sustainability, red marks expired food. */
+.donation-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.donation-card { display: flex; flex-direction: column; gap: 10px; border-top: 4px solid var(--green); }
+.donation-card.status-expired { border-top-color: var(--red); opacity: 0.85; }
+.donation-card.status-completed { border-top-color: var(--primary); }
+.donation-head { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.donation-meta { color: var(--muted); font-size: 0.9rem; }
+.donation-times { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; font-size: 0.88rem; }
+.donation-times dt { color: var(--muted); }
+.donation-times dd { margin: 0; }
+.claim-list { margin: 0; padding-left: 18px; font-size: 0.9rem; }
+progress { width: 100%; height: 10px; accent-color: var(--green); }
+
+/* Status badges use colour plus text so state is never colour-only. */
+.badge {
+  padding: 3px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+  background: var(--primary-soft); color: var(--primary-dark);
+}
+.badge-available { background: var(--green-soft); color: #166534; }
+.badge-partially_claimed { background: var(--amber-soft); color: var(--amber); }
+.badge-claimed { background: #dbeafe; color: #1e40af; }
+.badge-expired { background: var(--red-soft); color: #991b1b; }

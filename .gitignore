@@ -1,0 +1,14 @@
+# Dependencies and build output (never submit these)
+node_modules/
+dist/
+coverage/
+
+# Local environment and editor files
+.env
+.env.*
+*.pem
+*.key
+*.log
+.DS_Store
+.vscode/
+.idea/
