@@ -5,10 +5,10 @@
 ## Submission links (replace before submitting)
 
 - Demo video: **[PLACEHOLDER - replace with demo video URL]**
-- Live deployed application: **[PLACEHOLDER - replace with Vercel URL]**
+- Live deployed application: https://neha-9535844711-ise.github.io/mealmind-loop/
 - LinkedIn post (mention COPG Global and Zero Day Arena): **[PLACEHOLDER - replace with LinkedIn post URL]**
 
-None of these exist yet. Replace each placeholder with the real URL once it is available.
+
 
 ## Introduction
 
