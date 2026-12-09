@@ -95,3 +95,4 @@ GitHub Actions runs `npm ci`, `npm test` and `npm run build` on every push (`.gi
 2. In Vercel choose *Add New Project*, import the GitHub repository and keep the detected Vite settings
    (`vercel.json` already sets them).
 3. After the first deployment Vercel shows the live URL; paste it into the placeholder above.
+Built for the Zero Day Aerna Challenge.
